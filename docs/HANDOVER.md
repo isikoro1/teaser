@@ -12,3 +12,6 @@ Source created; build, browser testing, actual MP4 playback and visual quality N
 3. One-click generation, optional copy and platform-aware safe areas/length; verify official platform specs.
 4. URL capture later, with SSRF safeguards and separate service if necessary.
 No personal information, secrets, paid API, deployment or visibility changes without approval.
+
+## 追加のユーザー要件
+最終目標はアプリを渡すだけで録画から編集・出力まで完了すること。動画素材入力も維持。詳細と段階案は SPEC.md。Web URL自動撮影を先行候補とし、APK等は別途検討。自動撮影は未実装。
