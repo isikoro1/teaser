@@ -26,3 +26,9 @@ React / TypeScript / Vite をUI候補とし、動画生成を独立したモジ�
 
 ## 未決事項
 動画処理方式、ホスティング、費用、テンプレート、ライセンス。商標・名称重複は正式公開前に確認する。
+
+## 追加確定要件
+X、Google Play、YouTube予告、Shorts向けの高品質な広告動画を最小限の操作で生成する。投稿先を選択し、構成・演出を自動決定する。手動編集は必須にしない。
+
+## 初期実装の暫定判断
+React/TypeScript/Vite、Canvas、MediaRecorderのネイティブMP4出力。15秒・720p・音声なし。未対応ブラウザではエラー表示。正式採用は実機検証後。詳細は [HANDOVER.md](HANDOVER.md)。
