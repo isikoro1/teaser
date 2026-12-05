@@ -1,0 +1,14 @@
+# TEASER — Handover (2026-12-05)
+Read README.md, AGENTS.md and docs/SPEC.md first. Prototype branch feat/browser-mvp.
+## Product
+High-quality promotional creatives for X, Google Play, YouTube trailers and Shorts, with minimal manual effort. Avoid conventional timeline editing. Target presets currently choose aspect ratio only; platform-specific compliance not yet verified. Google Play workflow needs verification (YouTube promo URL rather than direct MP4 upload).
+## Implementation
+React/TypeScript/Vite, local Canvas renderer shared by preview and MediaRecorder export. No backend or paid API. 15 seconds, 720p, nominal 30 fps, silent, six assets max (50 MB each), two provisional visual styles. Native MP4 only; unsupported browsers show an error. No WebM mislabeled as MP4.
+## Verification
+Source created; build, browser testing, actual MP4 playback and visual quality NOT verified. No deployment. Run npm install, npm run build, npm run dev using Node 22.12+; test image/video mixes, portrait/landscape, cancel, unsupported codec, mobile memory, output playback and actual duration/frame rate. Check browser background throttling, video synchronization, asset cleanup and long text legibility. Add lockfile and automated tests.
+## Next priorities
+1. Verify actual MP4 on desktop and mobile; evaluate WebCodecs/muxer or fallback if needed.
+2. Upgrade typography, transitions, pacing, music and shot selection; compare against real promotional videos.
+3. One-click generation, optional copy and platform-aware safe areas/length; verify official platform specs.
+4. URL capture later, with SSRF safeguards and separate service if necessary.
+No personal information, secrets, paid API, deployment or visibility changes without approval.
