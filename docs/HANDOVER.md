@@ -15,3 +15,6 @@ No personal information, secrets, paid API, deployment or visibility changes wit
 
 ## 追加のユーザー要件
 最終目標はアプリを渡すだけで録画から編集・出力まで完了すること。動画素材入力も維持。詳細と段階案は SPEC.md。Web URL自動撮影を先行候補とし、APK等は別途検討。自動撮影は未実装。
+
+## 広告成果・選好学習の構想
+動画と投稿文の生成、投稿URLの追跡、人間の比較評価と実際の広告成果による継続改善を将来構想として記録した。詳細は [LEARNING.md](LEARNING.md)。未実装であり、外部API・自動投稿・学習利用規約の確認が必要。
