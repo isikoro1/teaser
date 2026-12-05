@@ -18,3 +18,6 @@ No personal information, secrets, paid API, deployment or visibility changes wit
 
 ## 広告成果・選好学習の構想
 動画と投稿文の生成、投稿URLの追跡、人間の比較評価と実際の広告成果による継続改善を将来構想として記録した。詳細は [LEARNING.md](LEARNING.md)。未実装であり、外部API・自動投稿・学習利用規約の確認が必要。
+
+## Verification checklist
+See [VERIFICATION.md](VERIFICATION.md). Runtime checkout blocked by DNS in current environment; full build and output remain unverified.
