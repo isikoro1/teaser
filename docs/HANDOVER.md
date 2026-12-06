@@ -24,3 +24,6 @@ See [VERIFICATION.md](VERIFICATION.md). Runtime checkout blocked by DNS in curre
 
 ## 2026-12-06 verification update
 The isolated existing engine compiled and generated two real H.264 MP4s in Chromium (portrait image, landscape mixed image/video); full decoding and preview cancellation passed. A non-monotonic DTS warning occurred in each decode. See VERIFICATION.md for exact results and limitations. A dependency-free HTML verification UI was created as a conversation artifact. The React application itself has not been built or tested; npm and GitHub direct DNS access still unavailable. No deployment. Next: reproducible repository test harness, lockfile/CI, timestamp integrity and device testing.
+
+## 2026-12-06 v0.2 experiment
+User rejected v0.1 as negative added value: smaller footage, meaningless copy, no benefit relative to direct posting. New isolated experiment: [highlight](../experiments/highlight/index.html). Select one video; sample frame differences; suggest a contiguous 15-second window when activity is concentrated, otherwise recommend original (also for <=18 seconds). No crop, overlay or forced resize; source audio via media element captureStream. Original and candidate shown side by side. This is an exploratory heuristic, not semantic editing or evidence of improved advertising quality. React MVP unchanged. See VERIFICATION.md.
