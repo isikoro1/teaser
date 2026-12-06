@@ -21,3 +21,6 @@ No personal information, secrets, paid API, deployment or visibility changes wit
 
 ## Verification checklist
 See [VERIFICATION.md](VERIFICATION.md). Runtime checkout blocked by DNS in current environment; full build and output remain unverified.
+
+## 2026-12-06 verification update
+The isolated existing engine compiled and generated two real H.264 MP4s in Chromium (portrait image, landscape mixed image/video); full decoding and preview cancellation passed. A non-monotonic DTS warning occurred in each decode. See VERIFICATION.md for exact results and limitations. A dependency-free HTML verification UI was created as a conversation artifact. The React application itself has not been built or tested; npm and GitHub direct DNS access still unavailable. No deployment. Next: reproducible repository test harness, lockfile/CI, timestamp integrity and device testing.
